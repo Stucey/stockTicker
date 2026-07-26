@@ -1,0 +1,17 @@
+[[stocks]]
+symbol = "GOOG"
+quantity = 100.0
+unit_cost = 50
+
+[[stocks]]
+symbol = "APPL"
+quantity = 420.0
+unit_cost = 69
+
+[[stocks]]
+symbol = "APPL"
+quantity = 69.0
+unit_cost = 67
+
+
+
