@@ -1,3 +1,5 @@
+refresh_interval = 30
+
 [[stocks]]
 symbol = "GOOG"
 quantity = 100.0
@@ -12,6 +14,5 @@ unit_cost = 69
 symbol = "APPL"
 quantity = 69.0
 unit_cost = 67
-
 
 
